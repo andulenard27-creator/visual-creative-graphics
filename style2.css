@@ -1,0 +1,167 @@
+/* Global */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8em;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #ff9800;
+}
+
+/* Hero */
+.hero {
+  background: #555 url('banner.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  opacity: 0.9;
+}
+
+/* Layout */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.posts {
+  flex: 1 1 600px;
+}
+
+.post {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin: 20px 0;
+  padding: 20px;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.post h2 {
+  color: #222;
+  margin-top: 10px;
+}
+
+.post .meta {
+  font-size: 0.9em;
+  color: #777;
+}
+
+.post a {
+  color: #ff9800;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.post a:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar */
+aside {
+  flex: 0 0 250px;
+  margin-left: 40px;
+}
+
+aside h3 {
+  border-bottom: 2px solid #ff9800;
+  padding-bottom: 5px;
+  margin-top: 20px;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside li {
+  margin: 8px 0;
+}
+
+aside input, aside button {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+aside button {
+  background-color: #ff9800;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+aside button:hover {
+  background-color: #e68900;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+}
+
+footer a {
+  color: #ff9800;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  aside {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}

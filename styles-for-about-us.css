@@ -1,0 +1,334 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #222;
+  color: #fff;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+}
+
+header nav ul li {
+  margin-left: 1rem;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.ai-tag {
+  font-size: 0.8rem;
+  background: #444;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* Banner */
+.banner {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #0A1F44;
+  color: #fff;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.banner-buttons .btn {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  background: #fff;
+  color: #333;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.banner-buttons .btn-secondary {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+/* Portfolio */
+.portfolio {
+  padding: 2rem;
+  text-align: center;
+}
+
+.filters button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width:max-content;
+
+  margin-top: 1rem;
+}
+
+.thumbnail {
+  background: #ddd;
+  padding: 2rem;
+  border-radius: 6px;
+}
+
+/* Services */
+.services {
+  padding: 2rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.service {
+  background: #f4f4f4;
+  padding: 2rem;
+  border-radius: 6px;
+}
+
+/* About */
+.about {
+  padding: 2rem;
+   text-align: center;
+  padding: 4rem 2rem;
+   background-color: #0A1F44;
+  background: #0A1F44;
+  color: #fff;
+  max-height: 1000px;
+}
+
+.about-content {
+  display: flex;
+  gap: 3rem;
+;
+}
+.main-para{
+  color: black;
+  justify-self: baseline;
+  align-self: start;
+}
+.photo {
+  flex: 1;
+  background: #ccc;
+  padding: 4rem;
+  max-height: fit-content;
+  text-align: center;
+}
+
+.bio {
+  flex: 2;
+  overflow: hidden;
+}
+
+/* Contact */
+.contact {
+  padding: 2rem;
+  display: flex;
+  gap: 2rem;
+  justify-self: baseline;
+  align-self: flex-end;
+}
+
+form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  padding: 0.8rem;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.li{
+  list-style: none;
+}
+.map {
+  flex: 1;
+  background: #ddd;
+  padding: 2rem;
+  width: 250px;
+  max-height: 200px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+footer .social-icons a {
+  margin: 0 0.5rem;
+  color: #fff;
+  text-decoration: none;
+}
+/* Container */
+.auth-container {
+  display: flex;
+  gap: 2rem;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Auth Box */
+.auth-box {
+  flex: 1;
+  min-width: 280px;
+}
+
+.auth-box h2 {
+  margin-bottom: 1rem;
+  color: #004080;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  padding: 0.8rem;
+  background: #ffcc00;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background: #e6b800;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.switch a {
+  color: #0073e6;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* Grid Layout */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  width: ;
+  padding: 20px;
+}
+
+/* Reuse testimonial card styling */
+.testimonial-card {
+  background: #d6cdcd;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.client-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.client-info h3 {
+  margin: 0;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.client-info p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #777;
+}
+
+.testimonial-text {
+  font-size: 1em;
+  line-height: 1.5;
+  color: #444;
+  font-style: italic;
+}
