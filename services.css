@@ -1,0 +1,127 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  background-color: #F8F9FA;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0A1F44;
+  color: white;
+  padding: 20px 60px;
+}
+
+nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.cta {
+  background-color: #FFD700;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(rgba(10,31,68,0.8), rgba(10,31,68,0.8)), url('services-bg.jpg') center/cover;
+  color: white;
+}
+
+.hero h1 span {
+  color: #FFD700;
+}
+
+.primary {
+  background-color: #FFD700;
+  color: #0A1F44;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.services {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 30px;
+  transition: transform 0.3s, border 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border: 2px solid #FFD700;
+}
+
+.process-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 60px;
+}
+
+.image {
+  width: 40%;
+  height: 300px;
+  background-color: #ccc;
+}
+
+.steps ul {
+  list-style: none;
+  padding: 0;
+}
+
+.steps li {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.steps span {
+  color: #FFD700;
+  font-weight: bold;
+}
+
+.testimonials {
+  background-color: #F8F9FA;
+  text-align: center;
+  padding: 80px 60px;
+}
+
+.testimonial {
+  margin: 20px auto;
+  max-width: 600px;
+  font-style: italic;
+}
+
+.cta-banner {
+  background-color: #0A1F44;
+  color: white;
+  text-align: center;
+  padding: 60px;
+}
+
+footer {
+  background-color: #0A1F44;
+  color: #FFD700;
+  text-align: center;
+  padding: 40px;
+}
